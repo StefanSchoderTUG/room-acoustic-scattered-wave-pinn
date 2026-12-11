@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this notebook or the trained model, please cite the article below."
+title: "Scattered-field PINN for a rectangular meeting room"
+type: software
+license: MIT
+authors:
+  - family-names: Schoder
+    given-names: Stefan
+  - family-names: Furmanová
+    given-names: Aneta
+  - family-names: Hruška
+    given-names: Viktor
+preferred-citation:
+  type: article
+  title: "Free-Field and Scattered Sound Field Separation for Improving PINN Training in Three-Dimensional Room Acoustics"
+  authors:
+    - family-names: Schoder
+      given-names: Stefan
+    - family-names: Furmanová
+      given-names: Aneta
+    - family-names: Hruška
+      given-names: Viktor
+  journal: "The Journal of the Acoustical Society of America"
+  notes: "Submitted"
+references:
+  - type: article
+    title: "DeepXDE: A deep learning library for solving differential equations"
+    authors:
+      - family-names: Lu
+        given-names: Lu
+      - family-names: Meng
+        given-names: Xuhui
+      - family-names: Mao
+        given-names: Zhiping
+      - family-names: Karniadakis
+        given-names: George Em
+    journal: "SIAM Review"
+    volume: 63
+    issue: 1
+    start: 208
+    end: 228
+    year: 2021
+    doi: "10.1137/19M1274067"
